@@ -1,0 +1,17 @@
+# Project Rules
+
+Tech Stack:
+- React
+- JavaScript
+- Node.js
+
+Coding Style:
+- Use functional components.
+- Use ES6+ syntax.
+- Write clean and reusable code.
+
+Git:
+- Follow Conventional Commits.
+
+AI:
+- Use Cursor AI for code assistance.
