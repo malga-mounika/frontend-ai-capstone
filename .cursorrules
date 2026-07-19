@@ -10,8 +10,25 @@ Coding Style:
 - Use ES6+ syntax.
 - Write clean and reusable code.
 
-Git:
+## Git
 - Follow Conventional Commits.
+- Keep each commit focused on one logical change.
 
-AI:
+## AI Workflow
 - Use Cursor AI for code assistance.
+- Inspect existing project files before generating code.
+- Ask the AI to explain its implementation plan before writing code.
+- Run and verify the application after AI-generated changes.
+# Form and AI Workflow Engineering Rules
+
+## Component and Validation Architecture
+- Code structure must separate complex layout logic; form input checking schemas must be modularized into helper files under `src/utils/`.
+- Form handlers must proactively disable submittal routines and prevent action events if any field validations fail.
+
+## Accessibility Requirements
+- All data entry elements must utilize structural `<label>` components bound precisely using explicit matching `id` attributes.
+- Inputs must apply dynamic state triggers via `aria-invalid` to actively point out styling errors to assistive technologies.
+
+## Workflow and Verification Gates
+- Always check structural workspace layouts before writing new file elements to guarantee component harmony.
+- Implement corresponding test frameworks (`*.test.jsx`) to explicitly confirm both valid and invalid submission loops before concluding tasks.
